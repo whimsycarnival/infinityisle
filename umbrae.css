@@ -1,0 +1,779 @@
+/* FONTS */
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+
+}
+
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.jolly-lodger-regular {
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* FONTS END */
+
+/*SCROLLBAR*/
+
+::-webkit-scrollbar {
+
+  width: 14px;
+}
+
+::-webkit-scrollbar-track {
+
+  background: #909294;
+}
+
+::-webkit-scrollbar-thumb {
+
+  background: #F0D68D;
+
+  border-radius: 10px;
+
+}
+
+/* MAIN */
+body { 
+  font-family: "Montserrat", "Poppins", sans-serif;
+  background-color: #e7f0f3;
+background-image:
+    linear-gradient(
+      to bottom,
+      #150530 0%,
+      #29234D 50%,
+      #313135 100%
+    ),
+    url("images/stardust.png");
+
+  background-repeat: no-repeat, repeat;
+  background-position: top left, top left;
+  background-size: 100% 100%, 500px auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main { 
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-family: "Jolly Lodger", sans-serif;
+  font-weight: 700;
+  color: #8d0fa6;
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 50px;
+  text-shadow: 1px 1px 2px #f45ff9, 0 0 15px rgb(252, 190, 243);
+}
+
+@media (min-width: 800px) {
+  h1 {font-size: 40px;}
+  .wavy-text span {font-size: 8rem;}
+}
+
+h2 {
+  font-family: "Montserrat", sans-serif;      
+  font-weight: 800;         
+  color: #2c3e50;          
+  letter-spacing: 0.5px;  
+}
+
+h3 {
+  font-family: "Montserrat", sans-serif;      
+  font-weight: 700;         
+  color: #2c3e50;          
+  letter-spacing: 0.5px;  
+}
+
+p {
+  font-size: 12px; 
+  color: #665879;
+  margin-top: 0;
+}
+
+/* wavy header text START */
+.wavy-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: nowrap;
+  max-width: 100%;
+}
+
+.wavy-text div {
+  animation: wave 3s ease-in-out infinite;
+  letter-spacing: 2px;
+  font-family: "Poppins", sans-serif;
+  text-shadow: 5px 5px #37015a;
+  z-index: -1;
+  opacity: 0.9;
+  font-size: clamp(1.5rem, 10vw, 5rem);
+  font-weight: 500;
+  color: #fff;
+}
+
+.wavy-text div:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.wavy-text div:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.wavy-text div:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.wavy-text div:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+.wavy-text div:nth-child(5) {
+  animation-delay: 0.8s;
+}
+
+.wavy-text div:nth-child(6) {
+  animation-delay: 1s;
+}
+
+.wavy-text div:nth-child(7) {
+  animation-delay: 1.2s;
+}
+
+.wavy-text div:nth-child(8) {
+  animation-delay: 1.4s;
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/*wavy header text animation end*/
+
+.header {
+  background-color: #17152B;
+  background-image: url('images/mysticmanorhead.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: 45%;
+  opacity: 0.8;
+  height:250px;
+  padding: 60px;
+}
+
+.tagline { 
+  background-color: #E8E5F0;
+  overflow: hidden;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  opacity: 0.5;
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* links bar */
+.topnav {
+  background-color:  #41366F;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 10px;
+  text-transform: lowercase;
+  width: 100%;
+}
+
+.topnav a {
+  float: inline-start;
+  color: #ebf6ff;
+  background-color: #41366F;
+  text-align: center;
+  letter-spacing:-1px;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-size: 17px;
+  border-radius: 150px;
+  font-weight: 600;
+  transition: 0.3s ease-in-out; 
+
+}
+
+.topnav a:hover {
+ background-color: #D9B5F0;
+ color: black;
+ transform: scale(1);
+ letter-spacing: 0.5px;
+}
+
+.topnav a.active {
+  background-color: #17152B;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+}
+
+/*links bar end*/
+
+/* ISLAND INFO*/
+
+.island-intro {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 35px;
+    padding: 45px;
+    margin: 25px;
+    border-radius: 20px;
+    align-items: center;
+    background: rgba(129, 115, 143, 0.35);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 20px rgba(183, 229, 139, 0.10);
+}
+
+/* ISLAND TITLE */
+
+.island-title {
+    font-size: 80px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #E8E5F0;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin-bottom: -20px;
+    font-family: "Jolly Lodger", sans-serif;
+     text-shadow: 0 0 10px #30b24c;
+}
+
+/* INFO IMG */
+
+.intro-grid {
+    position: relative;
+
+}
+
+
+.intro-image img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+
+.intro-charas {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 0px;
+    margin-left: 80px;
+}
+
+.intro-charas img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+}
+
+/* INFO BOX */
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+
+.island-desc {
+    position: relative;
+    z-index: 1;
+    background-color: white;
+    padding: 25px 25px 25px;
+    border-radius: 20px;
+    font-family: poppins;
+    font-weight: 500;
+}
+
+.island-desc p {
+    color:#17152B;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: -0.5px;
+    line-height: 1.6;
+}
+
+/* KEEPER SPOT */
+
+.keeper-spotlight {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 35px 25px;
+    padding: 30px;
+    background-color: #f5edf9;
+    border-radius: 20px;
+    overflow: visible;
+    background: rgba(129, 115, 143, 0.35);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 20px rgba(183, 229, 139, 0.10);
+}
+
+.keeper-image {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    overflow: visible;
+}
+
+.keeper-image img {
+    width: 450%;
+    max-width: 450px;
+    height: 450px;
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+    margin-left: -45px;
+    margin-top: -35px;
+    margin-bottom: -35px;
+    animation: keeperFloat 3s ease-in-out infinite;
+}
+
+.keeper-info {
+    flex: 2;
+    background-color: #ffffff;
+    padding: 38px 40px;
+    border-radius: 18px;
+    position: relative;
+}
+
+.keeper-info p:not(.section-label) {
+    color: #665879;
+    line-height: 1.7;
+}
+
+.keeper-info::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -80px;
+    width: 90px;
+    height: 5px;
+    background-color: #ffffff;
+    z-index: 0;
+}
+
+.keeper-portrait {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.keeper-portrait img {
+    width: 300px;
+    height: 300px;
+    object-fit: scale-down;
+
+}
+
+.keeper-info p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.section-label {
+    color: #947dbb;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+
+/* KEEPER FLOATING ANIMATION */
+
+@keyframes keeperFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* RESIDENT DIRECTORY */
+
+
+.world-residents {
+    margin: 35px 25px;
+    padding: 30px;
+    background-color: #f1d3f5;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.character-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    height: auto;
+    min-height: 0;
+
+    background-color: white;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 25px auto;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.character-card {
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+.character-card h3 {
+    margin-bottom: 0;
+}
+
+@media (max-width: 650px) {
+    .character-grid {
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .character-card {
+        flex: 0 0 120px;
+    }
+}
+
+@media (max-width: 650px) {
+    .island-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .keeper-spotlight {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+  
+/* THEME SONGS*/
+
+.island-music {
+    
+    padding: 8px 15px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 280px;
+    margin: 10px auto;
+    background: rgba(21, 6, 46, 0.864);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(54, 41, 54, 0.35);
+    box-shadow: 0 4px 20px rgba(183, 229, 139, 0.12);
+}
+
+.island-music h3 {
+    font-family: "Jolly Lodger", sans-serif;
+    color: #e3dcee;
+    font-size: 25px;
+    letter-spacing: 1px;
+        margin-top: 0;
+    margin-bottom: 5px;
+}
+
+#playButton {
+    background-color: #947dbb;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 18px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+#musicStatus {
+    color: #e7f9c0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    margin: 4px 0 0;
+}
+
+/* FLOATIES*/
+
+.intro-charas img {
+    animation: manorDance 2s ease-in-out infinite;
+    transform-origin: bottom center;
+}
+
+@keyframes manorDance {
+    0%, 100% {
+        transform: rotate(-2deg) translateY(0);
+    }
+
+    25% {
+        transform: rotate(3deg) translateY(-5px);
+    }
+
+    50% {
+        transform: rotate(-2deg) translateY(0);
+    }
+
+    75% {
+        transform: rotate(3deg) translateY(-5px);
+    }
+}
+
+/* SPARKLIES*/
+
+.intro-grid {
+    position: relative;
+}
+
+.intro-charas::before {
+    content: "✦";
+    position: absolute;
+    top: 15px;
+    left: -30px;
+    color: #ffffff;
+    font-size: 25px;
+    animation: sparkle 2s ease-in-out infinite;
+}
+
+.intro-charas::after {
+    content: "✧";
+    position: absolute;
+    top: 65px;
+    right: -10px;
+    color: #f7ff9e;
+    font-size: 30px;
+    animation: sparkle 2.5s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(0.8) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(20deg);
+    }
+}
+
+.island-desc::before {
+    content: "";
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-bottom: 18px solid white;
+}
+
+/* UMBRAE WOODS */
+
+
+.character-gallery {
+    width: 95%;
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 40px 30px;
+    background: rgba(129, 115, 143, 0.25);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.character-gallery h2 {
+    color: #D9B5F0;
+    font-family: "Jolly Lodger", system-ui;
+    font-size: 60px;
+    filter: drop-shadow(0 0 12px rgba(217, 181, 240, 0.35));
+}
+
+.gallery-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #ede1f5;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.character-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 5px;
+}
+
+.gallery-card {
+    flex: 0 0 240px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 0;
+    filter: drop-shadow(0 0 12px rgba(217, 181, 240, 0.35));
+}
+
+.gallery-card h3 {
+    color: #B7E58B;
+    font-family: "Jolly Lodger", system-ui;
+    font-size: 35px;
+    letter-spacing:2px;
+}
+
+.gallery-card p {
+    color: #E8E5F0;
+    font-size: 13px;
+}
+
+.floating-orbs {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.floating-orbs span {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: rgba(217, 181, 240, 0.22);
+    border-radius: 50%;
+    filter: blur(20px);
+    animation: floatOrb 8s infinite ease-in-out;
+}
+
+.floating-orbs span:nth-child(1) {
+    top: 15%;
+    left: 10%;
+}
+
+.floating-orbs span:nth-child(2) {
+    top: 60%;
+    left: 80%;
+    animation-delay: 2s;
+}
+
+.floating-orbs span:nth-child(3) {
+    top: 40%;
+    left: 45%;
+    animation-delay: 4s;
+}
+
+.floating-orbs span:nth-child(4) {
+    top: 80%;
+    left: 25%;
+    animation-delay: 1s;
+}
+
+.floating-orbs span:nth-child(5) {
+    top: 20%;
+    left: 70%;
+    animation-delay: 3s;
+}
+
+@keyframes floatOrb {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translateY(-35px);
+        opacity: 1;
+    }
+}
+
+footer {
+  font-size: 12px;
+  background-size: cover;
+  color: #abb4bc;
+  padding: 3px;
+  text-align: center;
+}
